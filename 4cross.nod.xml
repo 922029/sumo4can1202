@@ -1,0 +1,22 @@
+<nodes>
+    <!-- 4つの信号機付き交差点 (C1:左下, C2:右下, C3:左上, C4:右上) -->
+    <node id="C1" x="300" y="300" type="traffic_light"/>
+    <node id="C2" x="600" y="300" type="traffic_light"/>
+    <node id="C3" x="300" y="600" type="traffic_light"/>
+    <node id="C4" x="600" y="600" type="traffic_light"/>
+
+    <!-- 道路の端点 (N:北, S:南, W:西, E:東) -->
+    <!-- 下辺 -->
+    <node id="S1" x="300" y="0"   type="priority"/>
+    <node id="S2" x="600" y="0"   type="priority"/>
+    <!-- 上辺 -->
+    <node id="N1" x="300" y="900" type="priority"/>
+    <node id="N2" x="600" y="900" type="priority"/>
+    <!-- 左辺 -->
+    <node id="W1" x="0"   y="300" type="priority"/>
+    <node id="W2" x="0"   y="600" type="priority"/>
+    <!-- 右辺 -->
+    <node id="E1" x="900" y="300" type="priority"/>
+    <node id="E2" x="900" y="600" type="priority"/>
+</nodes>
+

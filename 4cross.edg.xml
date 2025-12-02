@@ -1,0 +1,40 @@
+<edges>
+    <!-- 水平方向 (西 <-> 東) -->
+    <edge id="W1_to_C1" from="W1" to="C1" numLanes="2" speed="13.9"/>
+    <edge id="C1_to_W1" from="C1" to="W1" numLanes="2" speed="13.9"/>
+    
+    <edge id="C1_to_C2" from="C1" to="C2" numLanes="2" speed="13.9"/>
+    <edge id="C2_to_C1" from="C2" to="C1" numLanes="2" speed="13.9"/>
+    
+    <edge id="C2_to_E1" from="C2" to="E1" numLanes="2" speed="13.9"/>
+    <edge id="E1_to_C2" from="E1" to="C2" numLanes="2" speed="13.9"/>
+    
+    <edge id="W2_to_C3" from="W2" to="C3" numLanes="2" speed="13.9"/>
+    <edge id="C3_to_W2" from="C3" to="W2" numLanes="2" speed="13.9"/>
+    
+    <edge id="C3_to_C4" from="C3" to="C4" numLanes="2" speed="13.9"/>
+    <edge id="C4_to_C3" from="C4" to="C3" numLanes="2" speed="13.9"/>
+    
+    <edge id="C4_to_E2" from="C4" to="E2" numLanes="2" speed="13.9"/>
+    <edge id="E2_to_C4" from="E2" to="C4" numLanes="2" speed="13.9"/>
+
+    <!-- 垂直方向 (南 <-> 北) -->
+    <edge id="S1_to_C1" from="S1" to="C1" numLanes="2" speed="13.9"/>
+    <edge id="C1_to_S1" from="C1" to="S1" numLanes="2" speed="13.9"/>
+    
+    <edge id="C1_to_C3" from="C1" to="C3" numLanes="2" speed="13.9"/>
+    <edge id="C3_to_C1" from="C3" to="C1" numLanes="2" speed="13.9"/>
+    
+    <edge id="C3_to_N1" from="C3" to="N1" numLanes="2" speed="13.9"/>
+    <edge id="N1_to_C3" from="N1" to="C3" numLanes="2" speed="13.9"/>
+
+    <edge id="S2_to_C2" from="S2" to="C2" numLanes="2" speed="13.9"/>
+    <edge id="C2_to_S2" from="C2" to="S2" numLanes="2" speed="13.9"/>
+    
+    <edge id="C2_to_C4" from="C2" to="C4" numLanes="2" speed="13.9"/>
+    <edge id="C4_to_C2" from="C4" to="C2" numLanes="2" speed="13.9"/>
+    
+    <edge id="C4_to_N2" from="C4" to="N2" numLanes="2" speed="13.9"/>
+    <edge id="N2_to_C4" from="N2" to="C4" numLanes="2" speed="13.9"/>
+</edges>
+

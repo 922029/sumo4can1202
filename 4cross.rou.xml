@@ -1,0 +1,35 @@
+<routes>
+    <vType id="DEFAULT_CAR" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="15.65" />
+
+    <route id="W_E" edges="W1_to_C1 C1_to_C2 C2_to_E1" />
+    <route id="W_N" edges="W1_to_C1 C1_to_C3 C3_to_N1" />
+    <route id="W_S" edges="W2_to_C3 C3_to_C1 C1_to_S1" />
+
+    <route id="E_W" edges="E1_to_C2 C2_to_C1 C1_to_W1" />
+    <route id="E_N" edges="E1_to_C2 C2_to_C4 C4_to_N2" />
+    <route id="E_S" edges="E2_to_C4 C4_to_C2 C2_to_S2" />
+
+    <route id="S_N" edges="S1_to_C1 C1_to_C3 C3_to_N1" />
+    <route id="S_E" edges="S1_to_C1 C1_to_C2 C2_to_E1" />
+    <route id="S_W" edges="S2_to_C2 C2_to_C1 C1_to_W1" />
+
+    <route id="N_S" edges="N1_to_C3 C3_to_C1 C1_to_S1" />
+    <route id="N_E" edges="N1_to_C3 C3_to_C4 C4_to_E2" />
+    <route id="N_W" edges="N2_to_C4 C4_to_C3 C3_to_W2" />
+    
+    <flow id="flow_W_E" type="DEFAULT_CAR" route="W_E" begin="0" end="3600" period="1.2" /> 
+    <flow id="flow_W_N" type="DEFAULT_CAR" route="W_N" begin="0" end="3600" period="3.6" /> 
+    <flow id="flow_W_S" type="DEFAULT_CAR" route="W_S" begin="0" end="3600" period="3.6" /> 
+
+    <flow id="flow_E_W" type="DEFAULT_CAR" route="E_W" begin="0" end="3600" period="1.2" /> 
+    <flow id="flow_E_N" type="DEFAULT_CAR" route="E_N" begin="0" end="3600" period="3.6" /> 
+    <flow id="flow_E_S" type="DEFAULT_CAR" route="E_S" begin="0" end="3600" period="3.6" /> 
+
+    <flow id="flow_S_N" type="DEFAULT_CAR" route="S_N" begin="0" end="3600" period="3.6" /> 
+    <flow id="flow_S_E" type="DEFAULT_CAR" route="S_E" begin="0" end="3600" period="10.8" /> 
+    <flow id="flow_S_W" type="DEFAULT_CAR" route="S_W" begin="0" end="3600" period="10.8" /> 
+
+    <flow id="flow_N_S" type="DEFAULT_CAR" route="N_S" begin="0" end="3600" period="3.6" /> 
+    <flow id="flow_N_E" type="DEFAULT_CAR" route="N_E" begin="0" end="3600" period="10.8" /> 
+    <flow id="flow_N_W" type="DEFAULT_CAR" route="N_W" begin="0" end="3600" period="10.8" /> 
+</routes>
